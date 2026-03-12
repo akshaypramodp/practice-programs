@@ -1,0 +1,10 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+class Main {
+   Main() {
+   }
+
+   public static void main(String[] var0) {
+      User var1 = new User("Akshay", 26, "akshaypramod@gmail.com", "Thrissur", 123);
+      var1.displayDetails();
+   }
+}

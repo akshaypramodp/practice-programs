@@ -1,0 +1,20 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+class User {
+   String name;
+   int age;
+   String email;
+   String place;
+   int phoneNumber;
+
+   User(String var1, int var2, String var3, String var4, int var5) {
+      this.name = var1;
+      this.age = var2;
+      this.email = var3;
+      this.place = var4;
+      this.phoneNumber = var5;
+   }
+
+   void displayDetails() {
+      System.out.println("Name: " + this.name + "\nAge: " + this.age + "\nEmail: " + this.email + "\nPlace: " + this.place + "\nPhone number: " + this.phoneNumber);
+   }
+}
